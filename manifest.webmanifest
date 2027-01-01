@@ -1,0 +1,15 @@
+{
+  "name": "Baraonda Test PWA",
+  "short_name": "Test PWA",
+  "id": "/pwa-test/",
+  "start_url": "/pwa-test/",
+  "scope": "/pwa-test/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0e0b10",
+  "theme_color": "#0e0b10",
+  "icons": [
+    { "src": "/pwa-test/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/pwa-test/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
